@@ -11,7 +11,7 @@ The script is supported on the following platforms and architectures:
 
 * GNU/Linux i686 (32 bit Linux on Intel x86 compatible processor)
 * GNU/Linux x86_64 (64 bit Linux on Intel x86 compatible processor)
-* GNU/Linux lx106 (32 bit Linux on ARM 106 compatible processor, e.g. Raspberry Pi)
+* GNU/Linux armv6l (32 bit Linux on ARM V6 LE compatible processor, e.g. Raspberry Pi)
 * Cygwin32 (32 bit Cygwin (POSIX environment) running on 32 bit or 64 bit Microsoft Windows)
 * OSX (64 bit macOS running on Intel x86 compatible processor)
 

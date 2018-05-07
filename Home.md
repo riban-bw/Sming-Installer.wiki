@@ -1,0 +1,26 @@
+Sming-Installer is a simple script to install a fully working Sming development environment. It installs the following modules:
+
+* Sming - the Sming libraries, headers, samples, etc.
+* ESP8266 SDK - Espressif software development kit for the ESP8266
+* esptool - Python script for uploading firmware to the ESP8266
+* esptool2 - Tool to manipulate firmware images
+* xtensa - Cross compiler tools which build firmware that will run on ESP8266
+* spiffy - Tool to create SPIFFS file system images
+
+The script is supported on the following platforms and architectures:
+
+* GNU/Linux i686 (32 bit Linux on Intel x86 compatible processor)
+* GNU/Linux x86_64 (64 bit Linux on Intel x86 compatible processor)
+* GNU/Linux lx106 (32 bit Linux on ARM 106 compatible processor, e.g. Raspberry Pi)
+* Cygwin32 (32 bit Cygwin (POSIX environment) running on 32 bit or 64 bit Microsoft Windows)
+* OSX (64 bit macOS running on Intel x86 compatible processor)
+
+Installation is performed from the command line of a POSIX terminal:
+
+```
+wget https://github.com/riban-bw/Sming-Installer/raw/master/install.sh
+chmod u+x install.sh
+./install.sh
+```
+
+This install all modules to a directory called Sming in the current working directory.

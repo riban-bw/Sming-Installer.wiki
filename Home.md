@@ -1,10 +1,10 @@
-Sming-Installer is a simple script to install a fully working Sming development environment. It installs the following modules:
+Sming-Installer is a simple script to install a fully working Sming development environment using pre-compiled packages. It installs the following modules:
 
 * Sming - the Sming libraries, headers, samples, etc.
-* ESP8266 SDK - Espressif software development kit for the ESP8266
+* ESP8266 SDK - Libraries and supporting files for the core ESP software development kit provided by Espressif
 * esptool - Python script for uploading firmware to the ESP8266
 * esptool2 - Tool to manipulate firmware images
-* xtensa - Cross compiler tools which build firmware that will run on ESP8266
+* xtensa-lx106-elf - Cross-compiler for compiling firmware that will run on the ESP8266.
 * spiffy - Tool to create SPIFFS file system images
 
 The script is supported on the following platforms and architectures:

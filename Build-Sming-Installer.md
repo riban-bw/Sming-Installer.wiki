@@ -17,18 +17,19 @@ This needs to be updated for each Sming release. It may be created from any plat
 
 * git clone https://github.com/SmingHub/Sming.git
 * cd Sming
-* git checkout 3.5.1
+* git checkout SMING_VERSION
 * export SMING_HOME=$PWD/Sming
-* export ESP_HOME=
-* cd $SMING_HOME
+* export ESP_HOME=PATH_TO_ESP_TOOLKIT
 * make -C $SMING_HOME dist-clean
 * make -C $SMING_HOME test
-* Build docs. (or don't - make available online)
 * cd ..
-* rm -rf .git AddingExternalSource.md appveyor.yml commandHandler.md CONTRIBUTING.md docker Readme.md
-* cd ..
-* zip -r Sming-X.Y.Z.zip Sming/Sming Sming/samples Sming/docs Sming/LICENSE Sming/tools/decode-stacktrace.py Sming/tools/memanalyzer.py
+* zip -r Sming-X.Y.Z.zip Sming/Sming Sming/samples Sming/LICENSE Sming/tools/decode-stacktrace.py Sming/tools/memanalyzer.py
 * Upload to bintray
+
+### Changes to Sming-Installer
+* git branch X.Y.Z
+* Change Sming version in header comments
+* Change SMING_VERSION
 
 ## SDK
 This is platform agnostic - a common package is used by all platforms.

@@ -30,6 +30,7 @@ This needs to be updated for each Sming release. It may be created from any plat
 * git branch X.Y.Z
 * Change Sming version in header comments
 * Change SMING_VERSION
+* Update README.md Sming version
 
 ## SDK
 This is platform agnostic - a common package is used by all platforms.

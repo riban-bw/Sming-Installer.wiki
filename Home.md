@@ -23,4 +23,4 @@ chmod u+x install.sh
 ./install.sh
 ```
 
-This install all modules to a directory called Sming in the current working directory.
+This installs all modules to a directory called Sming in the current working directory.

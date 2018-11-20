@@ -69,7 +69,7 @@ This does not need to be updated for each Sming release unless new version of Sm
 * zip spiffy-PLATFORM-ARCHITECTURE.zip spiffy.EXT
 * Upload to bintray
 
-## bintray
+## bintray (sming-bw)
 * Publish files
 
 ## github

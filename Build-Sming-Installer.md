@@ -20,6 +20,7 @@ This needs to be updated for each Sming release. It may be created from any plat
 * git checkout SMING_VERSION
 * export SMING_HOME=$PWD/Sming
 * export ESP_HOME=PATH_TO_ESP_TOOLKIT
+* chmod a+x $SMING_HOME/third-party/axtls-8266/tools/make_certs.sh
 * make -C $SMING_HOME dist-clean
 * make -C $SMING_HOME ENABLE_SSL=1 test
 * cd ..

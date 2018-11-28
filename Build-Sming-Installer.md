@@ -21,9 +21,10 @@ This needs to be updated for each Sming release. It may be created from any plat
 * export SMING_HOME=$PWD/Sming
 * export ESP_HOME=PATH_TO_ESP_TOOLKIT
 * make -C $SMING_HOME dist-clean
+* make -C $SMING_HOME
+* make -C $SMING_HOME clean
 * make -C $SMING_HOME ENABLE_SSL=1
 * chmod a+x $SMING_HOME/third-party/axtls-8266/tools/make_certs.sh
-* make -C $SMING_HOME ENABLE_SSL=1 test
 * cd ..
 * zip -r Sming-X.Y.Z.zip Sming/Sming Sming/samples Sming/LICENSE Sming/tools/decode-stacktrace.py Sming/tools/memanalyzer.py
 * Upload to bintray

@@ -11,16 +11,10 @@ This does not need to be updated for each Sming release unless new version of Sm
 * zip -r xtensa-lx106-elf-PLATFORM-ARCHITECTURE.zip xtensa-lx106-elf
 * Upload to bintray
 
-## SDK
-This is platform agnostic - a common package is used by all platforms.
-This does not need to be updated for each Sming release unless new version of Sming depends on or supports newer version of SDK.
-
-* wget https://github.com/espressif/ESP8266_NONOS_SDK/archive/v3.0.zip
-* Upload to bintray
-
 ## Sming
 This is platform agnostic - a common package is used by all platforms.
 This needs to be updated for each Sming release. It may be created from any platform.
+Since 3.7.0.1 Sming module includes the SDK.
 
 * git clone https://github.com/SmingHub/Sming.git
 * cd Sming

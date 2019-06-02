@@ -32,6 +32,7 @@ Since 3.7.0.1 Sming module includes the SDK.
 
 ### Changes to Sming-Installer
 * git branch X.Y.Z
+* git checkout x.y.z
 * Change Sming version in header comments
 * Change SMING_VERSION
 * Update README.md Sming version
